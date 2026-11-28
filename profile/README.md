@@ -1,3 +1,3 @@
-# Helium has moved
+# Helium - Student Planner
 
-Helium's repositories now live at **[github.com/inertlabs](https://github.com/inertlabs)**. Links to the old `HeliumEdu` repositories redirect there automatically.
+Helium is made by Inert Labs. Its code lives at **[github.com/inertlabs](https://github.com/inertlabs)**.
